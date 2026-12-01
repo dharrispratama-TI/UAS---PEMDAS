@@ -1,0 +1,23 @@
+{
+  "name": "uas-peminjaman-buku",
+  "version": "0.3.0",
+  "description": "Aplikasi console TypeScript untuk mencatat peminjaman buku perpustakaan (UAS Pemrograman Dasar)",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "cek": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "console",
+    "crud",
+    "perpustakaan",
+    "peminjaman"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
