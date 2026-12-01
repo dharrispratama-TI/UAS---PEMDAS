@@ -77,7 +77,6 @@ uas-peminjaman-buku/
 │   ├── PROPOSAL.md     (proposal dan analisis Bagian A)
 │   ├── FLOWCHART.md    (flowchart Bagian B, versi Mermaid + keterangan)
 │   ├── flowchart-menu-utama.png
-│   ├── PANDUAN_GIT.md  (alur branch, commit, dan Pull Request tim)
 │   └── UAS_T1G_Kelompok-08.docx (draft laporan)
 ├── package.json
 ├── tsconfig.json
