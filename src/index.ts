@@ -1,17 +1,3 @@
-/* =============================================================================
- * APLIKASI PEMINJAMAN BUKU PERPUSTAKAAN (Console TypeScript)
- * UAS Pemrograman Dasar - Kelas T1G, Kelompok 08, Fakultas Vokasi UB
- *
- * Seluruh kode program berada di file ini. Kode dibagi menjadi beberapa BLOK
- * sesuai pembagian tugas di README agar setiap anggota bisa bekerja di
- * branch masing-masing tanpa sering bentrok (merge conflict).
- *
- *   BLOK 0 - Bersama    : tipe data, konstanta, data awal (seed)
- *   BLOK 1 - Danial     : fungsi input terminal, menu utama (loop), fitur Create
- *   BLOK 2 - Cristian   : fungsi validasi input, fitur Read & Update
- *   BLOK 3 - Bagas      : fungsi utilitas & perhitungan, fitur Delete & Search
- *   BLOK 4 - Bersama    : titik masuk program (main)
- *
  * Cara menjalankan: npm install  lalu  npx ts-node src/index.ts
  * ========================================================================== */
 
