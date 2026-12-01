@@ -13,7 +13,7 @@ Aplikasi terminal untuk mencatat peminjaman buku di "Perpustakaan Cendekia": men
 |----|------|-----|-------------|--------------------------------------
 | 1 | Danial Rajwa Harris Pratama | 263140707111057 | https://github.com/dharrispratama-TI | Setup repository, struktur data dan seed (BLOK 0), fungsi input terminal, menu utama (loop), fitur **Create** dan validasinya (BLOK 1) 
 | 2 | Cristian Lambok Marshel | 263140707111077 | @&lt;username2&gt; | Fungsi validasi input (`bacaBilanganBulat`, `bacaTeksWajib`, `bacaKonfirmasi`), fitur **Read** dan **Update/pengembalian** (BLOK 2), flowchart dan Bab II laporan | 
-| 3 | Bagas Febrianto | 263140707111078 | @&lt;username3&gt; | Fungsi utilitas dan perhitungan (`formatRupiah`, `hitungDenda`, `tentukanStatus`, `hitungRingkasan`, `cariPeminjamanById`), fitur **Delete** dan **Search** (BLOK 3), README dan Bab I laporan | 
+| 3 | Bagas Febrianto | 263140707111078 | https://github.com/bagasvscode-svg | Fungsi utilitas dan perhitungan (`formatRupiah`, `hitungDenda`, `tentukanStatus`, `hitungRingkasan`, `cariPeminjamanById`), fitur **Delete** dan **Search** (BLOK 3), README dan Bab I laporan | 
 
 Kode di `src/index.ts` dibagi per BLOK sesuai tabel di atas agar tiap anggota bisa bekerja di branch masing-masing tanpa sering bentrok.
 
