@@ -71,23 +71,3 @@ uas-peminjaman-buku/
 ├── .gitignore
 └── README.md
 ```
-
-## Pemenuhan Ketentuan (sampai Progress 3)
-
-| Ketentuan | Lokasi di `src/index.ts` |
-|---|---|
-| Aritmatika `+ - * / %` | `formatRupiah()` (`%`, `-`, `+`), `hitungRingkasan()` (`-`), `bacaNamaPeminjam()` (`-`), `buatIdBaru()` (`+`) |
-| Perbandingan `> < >= <= === !==` | `bacaBilanganBulat()`, `tentukanStatus()`, `bacaNamaPeminjam()`, `menuUtama()`, `bacaKodePeminjaman()` |
-| Logika `&& \|\| !` | `bacaKonfirmasi()`, `hitungRingkasan()`, `bacaTeksWajib()`, `bacaJudulBuku()`, `hitungPinjamanAktif()` |
-| Compound `+= -= *= /=` | `hitungRingkasan()` (`+=`, `/=`), `formatRupiah()` (`-=`, `/=`), `hitungDenda()` (`*=`) |
-| if (>= 4, satu majemuk) | Banyak; majemuk di `hitungRingkasan()`, `hitungPinjamanAktif()`, `menuUtama()` |
-| switch (>= 3 case + default) | `menuUtama()` (7 case + default), `bacaKategori()` (4 case + default) |
-| Nested 3 tingkat | `bacaKodePeminjaman()`: `while` → `if` format → `if` duplikat |
-| string, number, boolean, const, let | Interface `Peminjaman`, konstanta BLOK 0, variabel `let` di tiap fungsi |
-| Loop | `while` (menu, validasi), `do...while` (`formatRupiah`), `for` (`hitungRingkasan`), `for...of` (`buatIdBaru`, `bacaKategori`), `forEach` (`hitungPinjamanAktif`) |
-| Array | `push` (`tambahPeminjaman`), `find` (`cariPeminjamanById`, `bacaJudulBuku`) |
-| Fungsi bertipe | 20+ fungsi; hitung: `hitungDenda()`, `hitungPinjamanAktif()`; void: `tampilkanMenu()`, `cetakGaris()`; tanpa parameter: `hitungRingkasan()`; dengan parameter: `formatRupiah()` |
-
-## Screenshot
-
-Lihat bagian 3.3 pada draft laporan di folder `docs/`.
