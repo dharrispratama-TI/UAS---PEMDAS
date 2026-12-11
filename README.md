@@ -22,11 +22,11 @@ Kode di `src/index.ts` dibagi per BLOK sesuai tabel di atas agar tiap anggota bi
 | Menu | Fitur | Status |
 |---|---|---|
 | 1 | Catat peminjaman (Create): kode otomatis/manual yang unik, validasi nama peminjam, judul, kategori, lama pinjam, konfirmasi Y/N | Sudah |
-| 2 | Lihat semua peminjaman (Read) | Progress 4 |
-| 3 | Lihat detail peminjaman berdasarkan kode (Read by ID) | Progress 4 |
-| 4 | Ubah data / catat pengembalian (Update) | Progress 5 |
-| 5 | Hapus catatan peminjaman dengan konfirmasi Y/N (Delete) | Progress 5 |
-| 6 | Cari peminjaman: kata kunci nama/judul + filter kategori/status (Search) | Progress 6 |
+| 2 | Lihat semua peminjaman (Read) | Sudah |
+| 3 | Lihat detail peminjaman berdasarkan kode (Read by ID) | Sudah |
+| 4 | Ubah data / catat pengembalian (Update) | Sudah |
+| 5 | Hapus catatan peminjaman dengan konfirmasi Y/N (Delete) | Sudah |
+| 6 | Cari peminjaman: kata kunci nama/judul + filter kategori/status (Search) | Sudah |
 | 0 | Keluar | Sudah |
 
 Menu utama berulang sampai pengguna memilih 0. Input menu kosong atau tidak valid ditolak dengan pesan, dan program tidak berhenti. Di atas menu tampil ringkasan: total catatan, jumlah yang masih dipinjam dan sudah kembali, total denda, rata-rata lama pinjam, dan jumlah peminjaman terlambat.
