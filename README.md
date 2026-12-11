@@ -12,22 +12,10 @@ Aplikasi terminal untuk mencatat peminjaman buku di "Perpustakaan Cendekia": men
 | No | Nama | NIM | Akun GitHub | Fitur / Bagian Kode yang Dikerjakan 
 |----|------|-----|-------------|--------------------------------------
 | 1 | Danial Rajwa Harris Pratama | 263140707111057 | https://github.com/dharrispratama-TI | Setup repository, struktur data dan seed (BLOK 0), fungsi input terminal, menu utama (loop), fitur **Create** dan validasinya (BLOK 1) 
-| 2 | Cristian Lambok Marshel | 263140707111077 | @&lt;username2&gt; | Fungsi validasi input (`bacaBilanganBulat`, `bacaTeksWajib`, `bacaKonfirmasi`), fitur **Read** dan **Update/pengembalian** (BLOK 2), flowchart dan Bab II laporan | 
+| 2 | Cristian Lambok Marshel | 263140707111077 | https://github.com/cristianlambok | Fungsi validasi input (`bacaBilanganBulat`, `bacaTeksWajib`, `bacaKonfirmasi`), fitur **Read** dan **Update/pengembalian** (BLOK 2), flowchart dan Bab II laporan | 
 | 3 | Bagas Febrianto | 263140707111078 | https://github.com/bagasvscode-svg | Fungsi utilitas dan perhitungan (`formatRupiah`, `hitungDenda`, `tentukanStatus`, `hitungRingkasan`, `cariPeminjamanById`), fitur **Delete** dan **Search** (BLOK 3), README dan Bab I laporan | 
 
 Kode di `src/index.ts` dibagi per BLOK sesuai tabel di atas agar tiap anggota bisa bekerja di branch masing-masing tanpa sering bentrok.
-
-### Rencana kerja per progress
-
-| Progress | Tenggat | Danial (Anggota 1) | Cristian (Anggota 2) | Bagas (Anggota 3) | Status |
-|---|---|---|---|---|---|
-| 1 | Sen, 23 Nov 2026 | Repo, `tsconfig.json`, `.gitignore`, Hello console | Proposal (`docs/PROPOSAL.md`) | README awal, tabel tugas | Selesai |
-| 2 | Jum, 27 Nov 2026 | Struktur data, seed, menu utama (loop + switch) | Fungsi validasi input, flowchart | Fungsi utilitas dan perhitungan denda (operator) | Selesai |
-| 3 | Sen, 30 Nov 2026 | Fitur Create (ID unik, push, konfirmasi) | Validasi teks/angka/Y-N dipakai di Create | Ringkasan di menu, batas pinjam aktif, cek pinjaman ganda | Selesai |
-| 4 | Rab, 2 Des 2026 | Review PR | Fitur Read (semua data + detail by ID, data kosong) | Review PR | Belum |
-| 5 | Jum, 4 Des 2026 | Review PR | Fitur Update (ubah data, catat pengembalian + hari terlambat) | Fitur Delete (konfirmasi Y/N) | Belum |
-| 6 | Sen, 7 Des 2026 | Review PR | Review PR | Fitur Search (kata kunci + filter) | Belum |
-| 7 | Jum, 11 Des 2026 | Finalisasi kode | Finalisasi laporan Bab II dan III | README final, Bab I | Belum |
 
 ## Fitur
 
