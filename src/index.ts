@@ -1,25 +1,7 @@
-/* =============================================================================
- * APLIKASI PEMINJAMAN BUKU PERPUSTAKAAN (Console TypeScript)
- * UAS Pemrograman Dasar - Kelas T1G, Kelompok 08, Fakultas Vokasi UB
- *
- * Seluruh kode program berada di file ini. Kode dibagi menjadi beberapa BLOK
- * sesuai pembagian tugas di README agar setiap anggota bisa bekerja di
- * branch masing-masing tanpa sering bentrok (merge conflict).
- *
- *   BLOK 0 - Bersama    : tipe data, konstanta, data awal (seed)
- *   BLOK 1 - Danial     : fungsi input terminal, menu utama (loop), fitur Create
- *   BLOK 2 - Cristian   : fungsi validasi input, fitur Read & Update
- *   BLOK 3 - Bagas      : fungsi utilitas & perhitungan, fitur Delete & Search
- *   BLOK 4 - Bersama    : titik masuk program (main)
- *
- * Cara menjalankan: npm install  lalu  npx ts-node src/index.ts
- * ========================================================================== */
-
-// Modul bawaan Node.js untuk membaca input dari terminal baris demi baris
 import * as readline from "readline";
 
 /* =============================================================================
- * BLOK 0 - BERSAMA: TIPE DATA, KONSTANTA, DAN DATA AWAL (SEED)
+ * BLOK 0 -TIPE DATA, KONSTANTA, DAN DATA AWAL (SEED)
  * ========================================================================== */
 
 // Struktur data (entitas) Peminjaman yang disimpan oleh aplikasi
@@ -70,7 +52,7 @@ const daftarPeminjaman: Peminjaman[] = [
 ];
 
 /* =============================================================================
- * BLOK 1 - ANGGOTA 1 (DANIAL): FUNGSI INPUT TERMINAL
+ * BLOK 1 -FUNGSI INPUT TERMINAL
  * ========================================================================== */
 
 // Mode TTY berarti pengguna mengetik langsung di terminal (bukan input dari file)
@@ -146,7 +128,7 @@ function tanya(pertanyaan: string): Promise<string> {
 }
 
 /* =============================================================================
- * BLOK 2 - ANGGOTA 2 (CRISTIAN): FUNGSI VALIDASI INPUT
+ * BLOK 2 -FUNGSI VALIDASI INPUT
  * ========================================================================== */
 
 // Menampilkan pesan kesalahan validasi dengan format yang seragam (fungsi void)
@@ -217,7 +199,7 @@ async function bacaKonfirmasi(pertanyaan: string): Promise<boolean> {
 }
 
 /* =============================================================================
- * BLOK 3 - ANGGOTA 3 (BAGAS): FUNGSI UTILITAS DAN PERHITUNGAN
+ * BLOK 3 -FUNGSI UTILITAS DAN PERHITUNGAN
  * ========================================================================== */
 
 // Mencetak garis pemisah; lebarnya selebar layar jika tidak ditentukan (fungsi void dengan parameter)
@@ -311,7 +293,7 @@ function cariPeminjamanById(id: string): Peminjaman | undefined {
 }
 
 /* =============================================================================
- * BLOK 1 - ANGGOTA 1 (DANIAL): FITUR CREATE (CATAT PEMINJAMAN) DAN VALIDASINYA
+ * BLOK 1 -FITUR CREATE (CATAT PEMINJAMAN) DAN VALIDASINYA
  * ========================================================================== */
 
 // Membuat kode peminjaman baru = angka kode terbesar yang ada + 1, sehingga selalu unik
@@ -500,7 +482,7 @@ async function tambahPeminjaman(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 2 - ANGGOTA 2 (CRISTIAN): FITUR READ (LIHAT DATA)
+ * BLOK 2 -FITUR READ (LIHAT DATA)
  * ========================================================================== */
 
 // Merapikan teks agar pas dengan lebar kolom tabel (dipotong atau ditambah spasi)
@@ -584,7 +566,7 @@ async function lihatDetailPeminjaman(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 2 - ANGGOTA 2 (CRISTIAN): FITUR UPDATE (UBAH DATA DAN PENGEMBALIAN)
+ * BLOK 2 -FITUR UPDATE (UBAH DATA DAN PENGEMBALIAN)
  * ========================================================================== */
 
 // Menyimpan data hasil perubahan ke posisi lamanya di dalam array
@@ -686,7 +668,7 @@ async function ubahPeminjaman(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 3 - ANGGOTA 3 (BAGAS): FITUR DELETE (HAPUS DATA)
+ * BLOK 3 -FITUR DELETE (HAPUS DATA)
  * ========================================================================== */
 
 // Fitur Delete: menghapus satu peminjaman setelah pengguna mengonfirmasi
@@ -714,7 +696,7 @@ async function hapusPeminjaman(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 3 - ANGGOTA 3 (BAGAS): FITUR SEARCH (CARI DATA)
+ * BLOK 3 -FITUR SEARCH (CARI DATA)
  * ========================================================================== */
 
 // Menampilkan pilihan filter bernomor; mengembalikan "" jika pengguna memilih semua
@@ -770,7 +752,7 @@ async function cariPeminjaman(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 1 - ANGGOTA 1 (DANIAL): MENU UTAMA (LOOP)
+ * BLOK 1 -MENU UTAMA (LOOP)
  * ========================================================================== */
 
 // Menampilkan judul, ringkasan peminjaman, dan daftar pilihan menu (fungsi tanpa parameter)
@@ -850,7 +832,7 @@ async function menuUtama(): Promise<void> {
 }
 
 /* =============================================================================
- * BLOK 4 - BERSAMA: TITIK MASUK PROGRAM
+ * BLOK 4 -TITIK MASUK PROGRAM
  * ========================================================================== */
 
 // Fungsi utama: menjalankan menu lalu menutup input setelah selesai
